@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Engineers' Day!</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+  <canvas id="background-canvas"></canvas>
+
+  <div class="site-container">
+    <header class="main-header">
+      <h1 class="glitch" data-text="HAPPY ENGINEER'S DAY">HAPPY ENGINEER'S DAY</h1>
+      <p class="subtitle">Organized by Tech Cult</p>
+      <p class="subtitle">Made by 3B</p> <!-- ✅ Added -->
+    </header>
+
+    <main class="content-container">
+      <div id="central-core" class="central-core">
+        <h2 id="core-title" class="hologram-text">Select a Branch</h2>
+        <div id="core-info" class="core-info">
+          Click on a branch to explore its core of innovation.
+        </div>
+        <div id="core-animation-container"></div>
+      </div>
+
+      <section class="card-grid">
+        <div class="engineer-card" data-branch="civil"><h3>Civil Engineering</h3></div>
+        <div class="engineer-card" data-branch="cse"><h3>Computer Science & Engineering</h3></div>
+        <div class="engineer-card" data-branch="cse_ds"><h3>Computer Science & Engineering (Data Science)</h3></div>
+        <div class="engineer-card" data-branch="ee"><h3>Electrical Engineering</h3></div>
+        <div class="engineer-card" data-branch="extc"><h3>Electronics & Telecommunication</h3></div>
+        <div class="engineer-card" data-branch="it"><h3>Information Technology</h3></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- JavaScript File -->
+  <script src="sukohi.js"></script>
+</body>
+</html>
